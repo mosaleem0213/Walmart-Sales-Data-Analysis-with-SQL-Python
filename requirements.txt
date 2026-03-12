@@ -1,0 +1,5 @@
+ pip install kaggle
+ pip install pandas
+ pip install pymysql
+ pip install sqlalchemy
+ pip install psycopg2  
